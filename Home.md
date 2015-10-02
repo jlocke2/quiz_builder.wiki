@@ -10,4 +10,5 @@ All POST and PATCH endpoints accept JSON data in the body of the request. All re
 
 ## USERS
 
+
 ## QUIZZES
