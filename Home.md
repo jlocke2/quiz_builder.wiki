@@ -12,3 +12,4 @@ All POST and PATCH endpoints accept JSON data in the body of the request. All re
 You can find all details about User related endpoints at <https://github.com/jlocke2/quiz_builder/wiki/Users>
 
 ## QUIZZES
+You can find all details about Quiz related endpoints at <https://github.com/jlocke2/quiz_builder/wiki/Quizzes>
