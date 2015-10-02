@@ -9,6 +9,6 @@ All requests must contain proper auth token to verify that the request is from a
 All POST and PATCH endpoints accept JSON data in the body of the request. All requests require a 'Content-Type': 'application/json' header. All responses are JSON.
 
 ## USERS
-
+You can find all details about User related endpoints at <https://github.com/jlocke2/quiz_builder/wiki/Users>
 
 ## QUIZZES
